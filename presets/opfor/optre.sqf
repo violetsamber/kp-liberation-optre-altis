@@ -76,7 +76,6 @@ opfor_vehicles = [
 opfor_vehicles_low_intensity = [
 	"OPTRE_FC_Wraith",
 	"OPTRE_FC_Spectre_AI",
-	"OPTRE_FC_Ghost_Zealot",
 	"OPTRE_FC_Ghost_Armor",
 	"OPTRE_FC_Ghost"
 
@@ -120,7 +119,7 @@ opfor_troup_transports = [
 
 // Enemy rotary-wings that will need to spawn in flight.
 opfor_choppers = [
-	"OPTRE_FC_Spirit",
+	"OPTRE_FC_Type26B_Banshee",
 	"OPTRE_FC_Spirit_Concussion"
 ];
 
