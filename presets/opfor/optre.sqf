@@ -9,21 +9,21 @@
 // Enemy infantry classes
 opfor_officer = "OPTRE_FC_Elite_Major";									//Major
 opfor_squad_leader = "OPTRE_FC_Elite_Minor";							//Minor
-opfor_team_leader = "OPTRE_FC_Elite_Major";									//Major
-opfor_sentry = "OPTRE_Jackal_F";											//Shield Jackal
-opfor_rifleman = "WBK_Grunt_2";									//Grunt Major
-opfor_rpg = "OPTRE_FC_Elite_MinorAT";										//Fuel Rod Elite
-opfor_grenadier = "WBK_Grunt_1";								    //Grunt Minor
-opfor_machinegunner = "WBK_Grunt_4";								// Grunt Ultra
-opfor_heavygunner = "WBK_Grunt_5";								//Grunt Basic 2
-opfor_marksman = "OPTRE_Jackal_Marksman_F";									//Jackal (Needle Rifle)
-opfor_sharpshooter = "OPTRE_Jackal_Sharpshooter_F";							//Jackal (Carbine)
-opfor_sniper = "OPTRE_Jackal_Sniper_F";										//Jackal (Beam Rifle)
-opfor_at = "WBK_Grunt_3";										//Grunt Fuel Rod
-opfor_aa = "OPTRE_FC_Elite_MinorAA";										//AA Elite
-opfor_medic = "WBK_Grunt_1";									//Grunt Basic
-opfor_engineer = "WBK_Grunt_5";									//Grunt Basic 2
-opfor_paratrooper = "OPTRE_FC_Elite_Zealot";							    //Zealot
+opfor_team_leader = "OPTRE_FC_Elite_Major";								//Major
+opfor_sentry = "OPTRE_Jackal_F";										//Shield Jackal
+opfor_rifleman = "WBK_Grunt_2";									        //Grunt Major
+opfor_rpg = "WBK_Grunt_3";						                        //Grunt Fuel Rod
+opfor_grenadier = "WBK_Grunt_1";							    	    //Grunt Minor
+opfor_machinegunner = "WBK_Grunt_2";						    		//Grunt Major
+opfor_heavygunner = "WBK_Grunt_5";							        	//Grunt Basic 2
+opfor_marksman = "OPTRE_Jackal_Marksman_F";			    				//Jackal (Needle Rifle)
+opfor_sharpshooter = "OPTRE_Jackal_Sharpshooter_F";						//Jackal (Carbine)
+opfor_sniper = "OPTRE_Jackal_Sniper_F";									//Jackal (Beam Rifle)
+opfor_at = "WBK_Grunt_3";									        	//Grunt Fuel Rod
+opfor_aa = "WBK_Grunt_3";									            //Grunt Fuel Rod
+opfor_medic = "WBK_Grunt_1";							        		//Grunt Basic
+opfor_engineer = "WBK_Grunt_5";						            		//Grunt Basic 2
+opfor_paratrooper = "OPTRE_FC_Elite_Zealot";						    //Zealot
 
 // Enemy vehicles used by secondary objectives.
 opfor_mrap = "OPTRE_FC_Spectre_Transport";                                 	// Transport Spectre 
