@@ -182,8 +182,11 @@ if ((!(_sector in blufor_sectors)) && (([markerPos _sector, [_opforcount] call K
         sleep 0.25;
     } forEach _vehtospawn;
 
+    //TODO Change how building ai spawning works
     if (_building_ai_max > 0) then {
+        //Get all buildings withing _building_range
         _allbuildings = (nearestObjects [_sectorpos, ["House"], _building_range]) select {alive _x};
+        //For each of the buildings get their positions
         _buildingpositions = [];
         {
             _buildingpositions = _buildingpositions + ([_x] call BIS_fnc_buildingPositions);
